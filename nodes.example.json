@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "id": "laptop-1",
+      "url": "http://laptop-1.tailnet.ts.net:8765",
+      "token_env": "NODE_TOKEN_LAPTOP_1",
+      "description": "Primary laptop (replace with your Tailscale MagicDNS name or private LAN URL)"
+    },
+    {
+      "id": "laptop-2",
+      "url": "http://laptop-2.tailnet.ts.net:8765",
+      "token_env": "NODE_TOKEN_LAPTOP_2",
+      "description": "Secondary laptop (replace with your Tailscale MagicDNS name or private LAN URL)"
+    },
+    {
+      "id": "laptop-3",
+      "url": "http://laptop-3.tailnet.ts.net:8765",
+      "token_env": "NODE_TOKEN_LAPTOP_3",
+      "description": "Third laptop (replace with your Tailscale MagicDNS name or private LAN URL)"
+    }
+  ]
+}
