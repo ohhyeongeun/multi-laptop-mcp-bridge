@@ -1,3 +1,5 @@
+[한국어](README.md) | [English](README.en.md) | [简体中文](README.zh.md)
+
 # multi-laptop-mcp-bridge
 
 서로 다른 3대(이상)의 노트북을 **MCP (Model Context Protocol)** 로 안전하게 연결하는 초경량 Python 브리지입니다.  
