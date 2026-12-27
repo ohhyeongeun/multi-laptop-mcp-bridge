@@ -18,6 +18,9 @@ dist/
 build/
 *.egg-info/
 
+# Rust
+rust/target/
+
 # OS / IDE
 .DS_Store
 Thumbs.db
